@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miyusagi Portfolio</title>
+<style>
+@import url('[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap)');
+
+/* --- GENERAL STYLES --- */
+body {
+    margin: 0;
+    background: #09090f;
+    font-family: 'Orbitron', sans-serif;
+    color: #dcdcff;
+}
+
+/* --- NAVIGATION --- */
+.navbar {
+    width: 100%;
+    padding: 20px 0;
+    background: #0e0e16;
+    text-align: center;
+    box-shadow: 0 0 20px #6d2eff44;
+}
+
+.navbar a {
+    text-decoration: none;
+    padding: 12px 25px;
+    margin: 0 10px;
+    border-radius: 6px;
+    background: #161622;
+    color: #c9afff;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #452c78;
+    color: #fff;
+}
+
+/* --- MAIN CONTAINER --- */
+.container {
+    width: 75%;
+    margin: 40px auto;
+    padding: 30px;
+    background: #0f0f18;
+    border-radius: 20px;
+    border: 2px solid #542fa8;
+    box-shadow: 0 0 25px #5119a555;
+}
+
+/* --- PAGE TITLES --- */
+.title {
+    font-size: 35px;
+    color: #cda7ff;
+    text-shadow: 0 0 10px #713bff;
+    margin-bottom: 10px;
+}
+
+/* --- SECTION HEADERS --- */
+.section {
+    font-size: 22px;
+    color: #b68cff;
+    margin-top: 35px;
+}
+
+/* --- GALLERY GRID --- */
+.gallery-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.gallery-item {
+    width: 100%;
+    height: 180px;
+    background: #1a1a28;
+    border: 2px solid #4e2a8a;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8a75d9;
+    font-size: 16px;
+    box-shadow: 0 0 15px #44198266;
+    transition: 0.3s;
+}
+
+.gallery-item:hover {
+    border-color: #b882ff;
+    color: #fff;
+}
+
+/* --- PROFILE PICTURE BOX --- */
+.pfp-box {
+    width: 220px;
+    height: 220px;
+    border-radius: 16px;
+    border: 3px solid #8b4aff;
+    overflow: hidden;
+    margin: 0 auto 25px auto;
+    box-shadow: 0 0 25px #7a39ffb5;
+    transition: 0.4s;
+}
+.pfp-box:hover {
+    box-shadow: 0 0 40px #a86bff;
+}
+.pfp-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<div class="navbar">
+    <a href="#home">HOME</a>
+    <a href="#info">INFO / TOS</a>
+    <a href="#gallery">GALLERY</a>
+    <a href="#jobs">JOBS</a>
+</div>
+
+<!-- HOME -->
+<div class="container" id="home">
+    <!-- PROFILE IMAGE -->
+    <div class="pfp-box">
+        <!-- 👇 CHANGE THE FILENAME BELOW TO MATCH YOUR IMAGE -->
+        <img src="https://use.ai/_next/image?url=https%3A%2F%2Ffiles.use.ai%2Ffiles%2Fchat%2Ffiles%2Ff4894925-43a0-4646-b157-3168ee9017e3-14e46103d4fc55e8e73b5e3c3d130528.jpg&w=1024&q=75" alt="Miyusagi Profile">
+    </div>
+
+    <h1 class="title">MIYUSAGI PORTFOLIO</h1>
+    <p><b>Status:</b> OPEN FOR PROJECTS</p>
+
+    <p>
+        I’m Miyusagi — a Thai creator with an INTJ‑T mind, blending logic and creativity.  
+        I specialize in coding, scripting, and 3D model creation with a precision‑based, futuristic style.
+    </p>
+
+    <p>
+        Since 2011, I’ve been building systems, prototypes, and sci‑fi inspired assets.  
+        My workflow is clean, efficient, teamwork‑friendly, and focused on high‑quality results.
+    </p>
+</div>
+
+<!-- INFO / TOS -->
+<div class="container" id="info">
+    <h1 class="title">INFO & TERMS</h1>
+
+    <div class="section">What I Can Do</div>
+    <ul>
+        <li>Coding / Scripting (game systems, logic, UI, optimization)</li>
+        <li>3D Model Creation (sci‑fi props, stylized assets)</li>
+        <li>Debugging / Performance Optimization</li>
+        <li>Feature + System Design</li>
+    </ul>
+
+    <div class="section">Terms of Service</div>
+    <ul>
+        <li>I only take clear, well‑defined requests.</li>
+        <li>Price depends on complexity & deadlines.</li>
+        <li>Payment is upfront or 50% upfront.</li>
+        <li>No refunds once work begins.</li>
+        <li>You may not resell or claim my work as your own.</li>
+        <li>Delivery time varies by project size.</li>
+    </ul>
+</div>
+
+<!-- GALLERY -->
+<div class="container" id="gallery">
+    <h1 class="title">GALLERY</h1>
+
+    <p>Preview of my models, scripts, prototypes, and visual experiments.</p>
+
+    <div class="gallery-box">
+        <div class="gallery-item">3D Model #1</div>
+        <div class="gallery-item">3D Model #2</div>
+        <div class="gallery-item">Script System</div>
+        <div class="gallery-item">UI Prototype</div>
+        <div class="gallery-item">Sci‑Fi Asset</div>
+        <div class="gallery-item">WIP Project</div>
+    </div>
+</div>
+
+<!-- JOBS -->
+<div class="container" id="jobs">
+    <h1 class="title">JOBS / COMMISSIONS</h1>
+
+    <div class="section">Available For:</div>
+    <ul>
+        <li>Game Scripting</li>
+        <li>3D Asset Creation</li>
+        <li>Debugging & Optimization</li>
+        <li>Full Feature / System Builds</li>
+    </ul>
+
+    <div class="section">How to Request</div>
+    <p>
+        Send:  
+        • Your idea  
+        • References  
+        • Deadline  
+        • Budget  
+        • What you need (coding / modeling / both)
+    </p>
+
+    <p><b>Contact:</b> Discord/Instagram : m_iyusagi</p>
+</div> 
+
+</body>
+</html>
